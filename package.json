@@ -1,0 +1,17 @@
+{
+  "name": "tp-fetch-weather",
+  "version": "1.0.0",
+  "description": "Weather API avec Fetch - NodeJS",
+  "main": "index_fetch.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index_fetch.js"
+  },
+  "author": "Assil Hedfi",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {},
+  "keywords": []
+}
